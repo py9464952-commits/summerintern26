@@ -46,5 +46,5 @@ let leader ={
 }
 //iterating
 for(let key in leader){
-    console.log(key+"_"+leader[key]);
+    console.log(key+"-"+leader[key]);
 }
